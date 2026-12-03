@@ -24,8 +24,6 @@
             <button class="btn" type="submit" style="width:100%">Sign in</button>
         </form>
     </div>
-    @if (app()->environment('local'))
-        <p class="demo-box">Demo accounts (password: password): admin@kpi.test, analyst@kpi.test, viewer@kpi.test</p>
-    @endif
+    <p class="demo-note">Demo accounts: <code>admin@kpi.test</code>, <code>analyst@kpi.test</code>, <code>viewer@kpi.test</code><br>Password: <code>password</code></p>
 </div>
 @endsection
